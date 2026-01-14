@@ -1,0 +1,8 @@
+{
+  "name": "MedVisual AI",
+  "description": "A high-fidelity medical diagram generator for MBBS students, providing detailed anatomical, physiological, and biochemical visualizations using Gemini Pro Image models.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
